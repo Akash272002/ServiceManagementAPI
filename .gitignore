@@ -13,3 +13,10 @@ obj/
 
 # Logs
 *.log
+
+# User uploaded files
+wwwroot/uploads/
+
+# Application configuration containing local secrets
+appsettings.json
+appsettings.Development.json
