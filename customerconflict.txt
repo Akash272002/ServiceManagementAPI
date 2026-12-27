@@ -1,1 +1,2 @@
-Customer status:Pending approval
+Customer status:In Progress - Pending approval
+
